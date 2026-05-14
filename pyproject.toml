@@ -10,7 +10,7 @@ readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.8"
 authors = [
-    { name = "Lab185 Team" }
+    { name = "Jovan Markov" }
 ]
 keywords = ["newport", "newfocus", "picomotor", "8742", "motion-control", "usb"]
 classifiers = [
@@ -41,11 +41,11 @@ dev = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/Lab185/newport-8742-picomotor"
-"Documentation" = "https://github.com/Lab185/newport-8742-picomotor#readme"
-"Bug Tracker" = "https://github.com/Lab185/newport-8742-picomotor/issues"
-"Repository" = "https://github.com/Lab185/newport-8742-picomotor"
-"Changelog" = "https://github.com/Lab185/newport-8742-picomotor/blob/main/CHANGELOG.md"
+"Homepage" = "https://github.com/JovanMarkov96/newport-8742-picomotor"
+"Documentation" = "https://github.com/JovanMarkov96/newport-8742-picomotor#readme"
+"Bug Tracker" = "https://github.com/JovanMarkov96/newport-8742-picomotor/issues"
+"Repository" = "https://github.com/JovanMarkov96/newport-8742-picomotor"
+"Changelog" = "https://github.com/JovanMarkov96/newport-8742-picomotor/blob/main/CHANGELOG.md"
 
 [project.scripts]
 picomotor-gui = "picomotor.gui:main"
